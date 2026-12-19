@@ -14,8 +14,8 @@
 
 ```powershell
 git lfs install
-git clone <前端仓库地址>
-cd <前端仓库目录>
+git clone https://github.com/taotaowulong123/Large-visual-screen.git
+cd Large-visual-screen
 git lfs pull
 ```
 
@@ -47,3 +47,6 @@ npm run build-only
 ```
 
 构建输出位于 `dist`。
+
+配套后端仓库：https://github.com/taotaowulong123/springboot。
+
